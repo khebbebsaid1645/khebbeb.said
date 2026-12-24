@@ -21,7 +21,7 @@
 --soft:#f4faf6;
 --text:#202b25;
 --muted:#748078;
---bg:#f7f9f7;
+--bg:#f3f8f4;
 --white:#fff;
 --border:#e6ece7;
 --shadow:0 12px 35px rgba(24,73,45,.07);
@@ -30,7 +30,18 @@
 
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:95px}
-body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+
+/* الخلفية الرئيسية: زخارف زليج جزائري */
+body{
+font-family:'Cairo',sans-serif;
+background-color:#f3f8f4;
+background-image:
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Crect width='120' height='120' fill='%23f3f8f4'/%3E%3Cg fill='none' stroke='%2316834b' stroke-opacity='.12' stroke-width='1.2'%3E%3Cpath d='M60 3 72 24 96 24 96 48 117 60 96 72 96 96 72 96 60 117 48 96 24 96 24 72 3 60 24 48 24 24 48 24Z'/%3E%3Cpath d='M60 15 69 33 87 33 87 51 105 60 87 69 87 87 69 87 60 105 51 87 33 87 33 69 15 60 33 51 33 33 51 33Z'/%3E%3Cpath d='M0 0 24 24 0 48 M120 0 96 24 120 48 M0 120 24 96 0 72 M120 120 96 96 120 72'/%3E%3C/g%3E%3Cg fill='%2316834b' fill-opacity='.07'%3E%3Ccircle cx='60' cy='60' r='4'/%3E%3Ccircle cx='0' cy='0' r='3'/%3E%3Ccircle cx='120' cy='0' r='3'/%3E%3Ccircle cx='0' cy='120' r='3'/%3E%3Ccircle cx='120' cy='120' r='3'/%3E%3C/g%3E%3C/svg%3E");
+background-attachment:fixed;
+color:var(--text);
+line-height:1.8
+}
+
 a{text-decoration:none;color:inherit}
 button,input,select,textarea{font-family:inherit}
 .container{width:min(1160px,92%);margin:auto}
@@ -44,7 +55,7 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border);po
 .navbar{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
 .brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
 
-/* أيقونة البروفايل الجديدة */
+/* أيقونة البروفايل */
 .brand-logo{
 width:48px;
 height:48px;
@@ -73,7 +84,9 @@ box-shadow:0 7px 18px rgba(22,131,75,.18)
 /* الواجهة الرئيسية */
 .hero{
 padding:85px 0 75px;
-background:radial-gradient(circle at 5% 15%,rgba(22,131,75,.09),transparent 28%),linear-gradient(135deg,#f2faf5,#fff 65%)
+background:
+radial-gradient(circle at 5% 15%,rgba(22,131,75,.10),transparent 28%),
+linear-gradient(135deg,rgba(234,246,239,.92),rgba(255,255,255,.82) 65%)
 }
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:65px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--light);color:var(--dark);border:1px solid #d8ecdf;border-radius:30px;padding:7px 15px;font-size:12px;font-weight:800;margin-bottom:22px}
@@ -138,7 +151,7 @@ font-size:12px;font-weight:800;line-height:1.8
 
 /* الإحصائيات */
 .stats{margin-top:-28px;position:relative;z-index:2}
-.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--border);box-shadow:var(--shadow);border-radius:18px;overflow:hidden}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);background:rgba(255,255,255,.96);border:1px solid var(--border);box-shadow:var(--shadow);border-radius:18px;overflow:hidden}
 .stat{text-align:center;padding:24px 15px;border-left:1px solid var(--border)}
 .stat:last-child{border-left:0}
 .stat strong{display:block;color:var(--green);font-size:30px;font-weight:900}
@@ -203,7 +216,7 @@ border-radius:0 0 0 7px
 
 /* التعريف بالمترشح */
 .about-grid,.vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.info-card{background:white;padding:30px;border:1px solid var(--border);border-radius:var(--radius);box-shadow:0 5px 20px rgba(24,73,45,.035)}
+.info-card{background:rgba(255,255,255,.94);padding:30px;border:1px solid var(--border);border-radius:var(--radius);box-shadow:0 5px 20px rgba(24,73,45,.035)}
 .info-card h3{
 font-size:19px;
 margin-bottom:15px;
@@ -233,8 +246,8 @@ background:var(--green)
 .bio-list li::before{content:"✓";position:absolute;right:0;top:10px;color:var(--green);font-weight:900}
 
 /* الرؤية والرسالة */
-.vision-section,.local-section{background:white}
-.vision-card{padding:32px;background:var(--soft);border:1px solid #e0eee4;border-radius:var(--radius)}
+.vision-section,.local-section{background:rgba(255,255,255,.88)}
+.vision-card{padding:32px;background:rgba(244,250,246,.96);border:1px solid #e0eee4;border-radius:var(--radius)}
 .vision-icon{width:48px;height:48px;border-radius:14px;background:var(--light);color:var(--green);display:grid;place-items:center;font-size:22px;margin-bottom:18px}
 .vision-card h3{
 font-size:20px;
@@ -250,16 +263,16 @@ border-radius:5px 0 0 5px
 
 /* المبادئ */
 .principles-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}
-.principle{background:white;border:1px solid var(--border);padding:22px 15px;border-radius:15px;text-align:center;transition:.2s}
+.principle{background:rgba(255,255,255,.94);border:1px solid var(--border);padding:22px 15px;border-radius:15px;text-align:center;transition:.2s}
 .principle:hover{transform:translateY(-4px);border-color:#b8ddc5;box-shadow:var(--shadow)}
 .principle-number{color:var(--green);font-size:22px;font-weight:900;display:block;margin-bottom:8px}
 .principle h3{font-size:13px}
 
 /* البرنامج */
-.program-section{background:#f1f7f3}
-.program-intro{background:white;border:1px solid var(--border);border-radius:15px;padding:22px;margin-bottom:25px;color:var(--muted);font-size:14px;text-align:center}
+.program-section{background:rgba(234,243,237,.91)}
+.program-intro{background:rgba(255,255,255,.96);border:1px solid var(--border);border-radius:15px;padding:22px;margin-bottom:25px;color:var(--muted);font-size:14px;text-align:center}
 .program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.program-item{background:white;border:1px solid var(--border);border-radius:15px;overflow:hidden;transition:.2s}
+.program-item{background:rgba(255,255,255,.96);border:1px solid var(--border);border-radius:15px;overflow:hidden;transition:.2s}
 .program-item:hover{border-color:#b8ddc5;box-shadow:var(--shadow)}
 .program-item summary{list-style:none;cursor:pointer;padding:21px;display:flex;align-items:center;gap:13px;font-size:14px;font-weight:800}
 .program-item summary::-webkit-details-marker{display:none}
@@ -269,15 +282,15 @@ border-radius:5px 0 0 5px
 .program-description{padding:0 21px 22px;color:var(--muted);font-size:13px}
 
 /* البلديات */
-.municipalities-section{background:#f7faf8}
+.municipalities-section{background:rgba(247,250,248,.90)}
 .municipality-summary{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:25px}
-.summary-pill{background:white;border:1px solid var(--border);border-radius:30px;padding:8px 17px;color:var(--dark);font-size:12px;font-weight:800}
+.summary-pill{background:rgba(255,255,255,.96);border:1px solid var(--border);border-radius:30px;padding:8px 17px;color:var(--dark);font-size:12px;font-weight:800}
 .search-box{max-width:650px;margin:0 auto 30px;position:relative}
-.search-box input{width:100%;padding:16px 20px;border:1px solid #dce8df;border-radius:13px;background:white;font-size:14px;outline:none;box-shadow:0 5px 18px rgba(24,73,45,.035)}
+.search-box input{width:100%;padding:16px 20px;border:1px solid #dce8df;border-radius:13px;background:rgba(255,255,255,.97);font-size:14px;outline:none;box-shadow:0 5px 18px rgba(24,73,45,.035)}
 .search-box input:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(22,131,75,.09)}
 .search-result{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
 .district-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.district-card{background:white;border:1px solid var(--border);border-radius:16px;padding:20px;transition:.2s}
+.district-card{background:rgba(255,255,255,.96);border:1px solid var(--border);border-radius:16px;padding:20px;transition:.2s}
 .district-card:hover{border-color:#b8ddc5;box-shadow:var(--shadow);transform:translateY(-2px)}
 .district-title{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:13px;margin-bottom:13px;border-bottom:1px solid var(--border)}
 .district-title h3{font-size:15px;color:var(--dark)}
@@ -311,7 +324,7 @@ background:linear-gradient(90deg,#16834b,#8bcba2);
 border-radius:10px;animation:roadmapProgress 12s ease-in-out infinite
 }
 .roadmap-item{
-position:relative;background:white;border:1px solid var(--border);border-radius:17px;
+position:relative;background:rgba(255,255,255,.96);border:1px solid var(--border);border-radius:17px;
 padding:35px 20px 24px;text-align:center;transition:.3s;z-index:1
 }
 .roadmap-item:hover{transform:translateY(-5px);border-color:#b8ddc5;box-shadow:var(--shadow)}
@@ -374,7 +387,7 @@ box-shadow:0 6px 18px rgba(0,0,0,.08)
 .participation-section .section-heading h2::before,
 .participation-section .section-heading h2::after{border-color:#b9e4c9}
 .participation-section .section-heading p{color:rgba(255,255,255,.78)}
-.form-card{max-width:850px;margin:auto;background:white;color:var(--text);border-radius:20px;padding:32px;box-shadow:var(--shadow)}
+.form-card{max-width:850px;margin:auto;background:rgba(255,255,255,.98);color:var(--text);border-radius:20px;padding:32px;box-shadow:var(--shadow)}
 .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .form-group{margin-bottom:18px}
 .form-group label{display:block;font-size:13px;font-weight:800;color:var(--dark);margin-bottom:7px}
@@ -390,7 +403,7 @@ box-shadow:0 6px 18px rgba(0,0,0,.08)
 .form-privacy{font-size:11px;color:var(--muted);margin-top:15px;text-align:center}
 
 /* التواصل الاجتماعي */
-.contact-card{max-width:850px;margin:auto;background:white;border:1px solid var(--border);border-radius:20px;padding:35px;text-align:center;box-shadow:var(--shadow)}
+.contact-card{max-width:850px;margin:auto;background:rgba(255,255,255,.96);border:1px solid var(--border);border-radius:20px;padding:35px;text-align:center;box-shadow:var(--shadow)}
 .contact-card p{color:var(--muted);font-size:14px;margin-top:10px}
 .contact-note{margin-top:12px;display:inline-block;background:var(--light);color:var(--dark);border-radius:10px;padding:9px 15px;font-size:12px;font-weight:700}
 .social-links{display:flex;justify-content:center;align-items:center;gap:13px;flex-wrap:wrap;margin-top:25px}

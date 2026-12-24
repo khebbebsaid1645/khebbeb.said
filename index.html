@@ -52,7 +52,36 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border);po
 .btn-outline{background:white;color:var(--dark);border:1px solid #d9e7dd}
 .btn-outline:hover{border-color:var(--green);background:var(--soft)}
 .hero-card{background:white;padding:32px;border-radius:25px;box-shadow:var(--shadow);border:1px solid var(--border);text-align:center}
-.profile-symbol{width:115px;height:115px;background:linear-gradient(145deg,#16834b,#0d6036);color:white;border-radius:30px;display:grid;place-items:center;font-size:38px;font-weight:900;margin:5px auto 22px;box-shadow:0 12px 25px rgba(22,131,75,.2)}
+
+/* الصورة الشخصية */
+.profile-photo-wrap{
+position:relative;
+width:100%;
+max-width:290px;
+margin:0 auto 22px;
+isolation:isolate;
+}
+.profile-photo-wrap::after{
+content:"";
+position:absolute;
+z-index:-1;
+bottom:5px;
+left:12%;
+width:76%;
+height:35px;
+background:rgba(22,131,75,.24);
+filter:blur(25px);
+border-radius:50%;
+}
+.profile-photo{
+display:block;
+width:100%;
+height:auto;
+max-height:370px;
+object-fit:contain;
+object-position:center bottom;
+margin:auto;
+}
 .hero-card h2{font-size:22px}
 .hero-card p{color:var(--muted);font-size:13px}
 .profile-divider{height:1px;background:var(--border);margin:22px 0}
@@ -169,6 +198,7 @@ footer{background:#123d29;color:white;padding:35px 0 20px}
 .hero-grid,.about-grid,.vision-grid{grid-template-columns:1fr}
 .hero-grid{gap:35px}
 .hero-card{max-width:420px;width:100%;margin:auto}
+.profile-photo-wrap{max-width:250px}
 .stats-grid{grid-template-columns:1fr}
 .stat{border-left:0;border-bottom:1px solid var(--border);padding:15px}
 .stat:last-child{border-bottom:0}
@@ -230,7 +260,14 @@ section{padding:65px 0}
 </div>
 </div>
 <div class="hero-card">
-<div class="profile-symbol">KS</div>
+<div class="profile-photo-wrap">
+<img
+class="profile-photo"
+src="https://raw.githubusercontent.com/khebbebsaid1645/khebbeb.said/main/khebbeb-said.jpg.png"
+alt="الصورة الشخصية لخباب سعيد"
+loading="eager"
+>
+</div>
 <h2>خباب سعيد</h2>
 <p>مترشح لعضوية المجلس الأعلى للشباب</p>
 <div class="profile-divider"></div>

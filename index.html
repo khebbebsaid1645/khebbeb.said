@@ -67,31 +67,33 @@ background-position:center center;
 .topbar-content{display:flex;justify-content:space-between;gap:15px}
 
 /* القائمة الرئيسية */
-header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;backdrop-filter:blur(12px)}
-.navbar{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:25px}
-.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+header{
+background:rgba(255,255,255,.96);
+border-bottom:1px solid var(--border);
+position:sticky;
+top:0;
+z-index:100;
+backdrop-filter:blur(12px)
+}
 
-.brand-logo{
-width:48px;
-height:48px;
-border-radius:15px;
-display:grid;
-place-items:center;
-background:linear-gradient(145deg,#eaf7ef,#d7eddf);
-border:1px solid #cce6d5;
-color:var(--green);
-box-shadow:0 5px 15px rgba(22,131,75,.13);
-font-size:22px;
-transition:.3s
+.navbar{
+min-height:78px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:25px
 }
-.brand:hover .brand-logo{
-transform:translateY(-3px) rotate(-4deg);
-background:linear-gradient(145deg,#dff2e5,#c8e7d3);
-box-shadow:0 7px 18px rgba(22,131,75,.18)
+
+.nav-links{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:22px;
+list-style:none;
+font-size:12px;
+font-weight:700
 }
-.brand-name strong{display:block;font-size:14px;line-height:1.6}
-.brand-name small{display:block;color:var(--muted);font-size:10px;line-height:1.6}
-.nav-links{display:flex;align-items:center;gap:20px;list-style:none;font-size:12px;font-weight:700}
+
 .nav-links a{color:#56635a;transition:.25s;position:relative}
 .nav-links a:not(.nav-cta)::after{
 content:"";
@@ -177,42 +179,113 @@ gap:65px
 
 /* بطاقة المترشح */
 .hero-card{
-position:relative;background:linear-gradient(160deg,#fff 0%,#fff 65%,#f7fcf8 100%);
-padding:28px 27px 25px;border-radius:28px;border:1px solid #e5eee7;
-box-shadow:0 18px 48px rgba(24,73,45,.09);text-align:center;overflow:hidden;
+position:relative;
+background:linear-gradient(160deg,#fff 0%,#fff 65%,#f7fcf8 100%);
+padding:28px 27px 25px;
+border-radius:28px;
+border:1px solid #e5eee7;
+box-shadow:0 18px 48px rgba(24,73,45,.09);
+text-align:center;
+overflow:hidden;
 transition:transform .35s,box-shadow .35s
 }
 .hero-card:hover{transform:translateY(-5px);box-shadow:0 23px 55px rgba(24,73,45,.13)}
 .hero-card::before{
-content:"";position:absolute;top:0;right:0;left:0;height:4px;
+content:"";
+position:absolute;
+top:0;
+right:0;
+left:0;
+height:4px;
 background:linear-gradient(90deg,#b9e4c9,var(--green),#b9e4c9)
 }
+
 .profile-label{
-display:inline-block;background:#f1f8f3;color:var(--dark);
-border:1px solid #dceee2;border-radius:30px;padding:5px 14px;
-font-size:11px;font-weight:800;margin-bottom:15px
+display:inline-block;
+background:#f1f8f3;
+color:var(--dark);
+border:1px solid #dceee2;
+border-radius:30px;
+padding:5px 14px;
+font-size:11px;
+font-weight:800;
+margin-bottom:15px
 }
-.profile-photo-wrap{position:relative;width:100%;max-width:290px;margin:0 auto 14px;isolation:isolate}
-.profile-photo-wrap::after{
-content:"";position:absolute;z-index:-1;bottom:0;left:5%;width:90%;height:75px;
-background:radial-gradient(ellipse at center,rgba(22,131,75,.28) 0%,rgba(22,131,75,.15) 38%,rgba(22,131,75,0) 75%);
-filter:blur(20px);border-radius:50%
-}
-.profile-photo-wrap::before{
-content:"";position:absolute;z-index:2;pointer-events:none;bottom:0;left:0;right:0;height:43%;
+
+/* خلفية زخرفية مندمجة مع صورة المترشح */
+.profile-photo-wrap{
+position:relative;
+width:100%;
+max-width:320px;
+height:350px;
+margin:0 auto 14px;
+isolation:isolate;
+overflow:hidden;
+border-radius:48% 48% 20% 20% / 38% 38% 18% 18%;
 background:
-radial-gradient(ellipse at 8% 100%,rgba(22,131,75,.20) 0%,rgba(22,131,75,0) 70%),
-radial-gradient(ellipse at 92% 100%,rgba(22,131,75,.20) 0%,rgba(22,131,75,0) 70%),
-linear-gradient(to top,rgba(22,131,75,.16) 0%,rgba(22,131,75,.07) 25%,rgba(22,131,75,0) 100%);
+radial-gradient(ellipse at 50% 25%,rgba(255,255,255,.96) 0%,rgba(255,255,255,.4) 35%,transparent 70%),
+linear-gradient(155deg,#eaf6ef 0%,#d8eddf 48%,#f7fbf8 100%);
+box-shadow:inset 0 -25px 45px rgba(22,131,75,.08)
+}
+
+/* زخرفة زليج خلف الصورة */
+.profile-photo-wrap::before{
+content:"";
+position:absolute;
+z-index:0;
+inset:0;
+pointer-events:none;
+opacity:.55;
+background-image:
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='110' viewBox='0 0 110 110'%3E%3Cg fill='none' stroke='%2316834b' stroke-width='1' stroke-opacity='.23'%3E%3Cpath d='M55 4 68 27 94 27 94 43 106 55 94 67 94 83 68 83 55 106 42 83 16 83 16 67 4 55 16 43 16 27 42 27Z'/%3E%3Cpath d='M55 23 65 40 82 40 82 49 91 55 82 61 82 70 65 70 55 87 45 70 28 70 28 61 19 55 28 49 28 40 45 40Z'/%3E%3C/g%3E%3C/svg%3E");
+background-size:110px 110px;
+background-position:center;
+mask-image:linear-gradient(to bottom,black 0%,rgba(0,0,0,.8) 60%,transparent 100%);
+-webkit-mask-image:linear-gradient(to bottom,black 0%,rgba(0,0,0,.8) 60%,transparent 100%)
+}
+
+/* وهج أخضر ناعم أسفل الصورة */
+.profile-photo-wrap::after{
+content:"";
+position:absolute;
+z-index:2;
+pointer-events:none;
+bottom:0;
+left:0;
+right:0;
+height:38%;
+background:
+radial-gradient(ellipse at 8% 100%,rgba(22,131,75,.22) 0%,rgba(22,131,75,0) 70%),
+radial-gradient(ellipse at 92% 100%,rgba(22,131,75,.22) 0%,rgba(22,131,75,0) 70%),
+linear-gradient(to top,rgba(22,131,75,.22) 0%,rgba(22,131,75,.08) 35%,rgba(22,131,75,0) 100%);
 mask-image:linear-gradient(to top,black 0%,rgba(0,0,0,.8) 25%,transparent 100%);
 -webkit-mask-image:linear-gradient(to top,black 0%,rgba(0,0,0,.8) 25%,transparent 100%)
 }
-.profile-photo{display:block;position:relative;z-index:1;width:100%;height:auto;max-height:370px;object-fit:contain;object-position:center bottom;margin:auto}
+
+.profile-photo{
+display:block;
+position:relative;
+z-index:1;
+width:100%;
+height:100%;
+object-fit:contain;
+object-position:center bottom;
+margin:auto;
+filter:drop-shadow(0 8px 12px rgba(23,75,43,.10))
+}
+
 .profile-name{font-size:27px;font-weight:900;line-height:1.5;color:#1d3326;margin-top:4px}
 .profile-role{
-display:inline-block;margin-top:7px;padding:7px 15px;background:#edf7f0;
-border:1px solid #dceee2;color:var(--dark);border-radius:30px;
-font-size:12px;font-weight:800;line-height:1.8
+display:inline-block;
+margin-top:7px;
+padding:7px 15px;
+background:#edf7f0;
+border:1px solid #dceee2;
+color:var(--dark);
+border-radius:30px;
+font-size:12px;
+font-weight:800;
+line-height:1.8
 }
 .profile-divider{height:1px;background:linear-gradient(to right,transparent,#dce9df,transparent);margin:22px 0 18px}
 .profile-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
@@ -584,13 +657,13 @@ transform:translateY(0)
 @media(max-width:700px){
 .topbar-content{justify-content:center;text-align:center}
 .topbar-content span:last-child{display:none}
-.navbar{min-height:auto;padding:14px 0;align-items:flex-start;flex-direction:column;gap:13px}
-.nav-links{width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:5px;gap:18px}
+.navbar{min-height:auto;padding:14px 0;align-items:center;flex-direction:column;gap:13px}
+.nav-links{width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:5px;gap:18px;justify-content:flex-start}
 .hero{padding:55px 0 65px}
 .hero-grid,.about-grid,.vision-grid{grid-template-columns:1fr}
 .hero-grid{gap:35px}
 .hero-card{max-width:420px;width:100%;margin:auto}
-.profile-photo-wrap{max-width:250px}
+.profile-photo-wrap{max-width:250px;height:310px}
 .profile-name{font-size:25px}
 .stats-grid{grid-template-columns:1fr}
 .stat{border-left:0;border-bottom:1px solid var(--border);padding:15px}
@@ -648,13 +721,6 @@ background-size:140px 140px
 
 <header>
 <div class="container navbar">
-<a href="#home" class="brand">
-<span class="brand-logo" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></span>
-<div class="brand-name">
-<strong>المترشح: خباب سعيد</strong>
-<small>المجلس الأعلى للشباب عن بلدية وولاية ميلة</small>
-</div>
-</a>
 <ul class="nav-links">
 <li><a href="#home">الرئيسية</a></li>
 <li><a href="#about">من أنا؟</a></li>

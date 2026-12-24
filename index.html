@@ -123,7 +123,6 @@ linear-gradient(135deg,rgba(234,246,239,.97),rgba(255,255,255,.96) 65%);
 border-bottom:1px solid #dcece1;
 }
 
-/* زليج خفيف جداً في الواجهة */
 .hero::before{
 content:"";
 position:absolute;
@@ -136,7 +135,6 @@ background-size:160px 160px;
 background-position:center;
 }
 
-/* لمسة دائرية هادئة */
 .hero::after{
 content:"";
 position:absolute;
@@ -212,7 +210,6 @@ font-weight:800;
 margin-bottom:15px
 }
 
-/* خلفية زخرفية مندمجة مع صورة المترشح */
 .profile-photo-wrap{
 position:relative;
 width:100%;
@@ -228,7 +225,6 @@ linear-gradient(155deg,#eaf6ef 0%,#d8eddf 48%,#f7fbf8 100%);
 box-shadow:inset 0 -25px 45px rgba(22,131,75,.08)
 }
 
-/* زخرفة زليج خلف الصورة */
 .profile-photo-wrap::before{
 content:"";
 position:absolute;
@@ -244,7 +240,6 @@ mask-image:linear-gradient(to bottom,black 0%,rgba(0,0,0,.8) 60%,transparent 100
 -webkit-mask-image:linear-gradient(to bottom,black 0%,rgba(0,0,0,.8) 60%,transparent 100%)
 }
 
-/* وهج أخضر ناعم أسفل الصورة */
 .profile-photo-wrap::after{
 content:"";
 position:absolute;
@@ -398,6 +393,105 @@ transition:width .3s
 .bio-list li{position:relative;padding:10px 28px 10px 0;border-bottom:1px solid var(--border);color:#59675e;font-size:13px}
 .bio-list li:last-child{border-bottom:0}
 .bio-list li::before{content:"✓";position:absolute;right:0;top:10px;color:var(--green);font-weight:900}
+
+/* قسم التسجيل والتصويت */
+.election-section{
+background:linear-gradient(145deg,rgba(234,246,239,.94),rgba(255,255,255,.96));
+}
+.election-card{
+max-width:950px;
+margin:auto;
+background:rgba(255,255,255,.97);
+border:1px solid #dcece1;
+border-radius:22px;
+padding:32px;
+box-shadow:var(--shadow);
+}
+.election-intro{
+color:var(--muted);
+font-size:14px;
+text-align:center;
+max-width:760px;
+margin:0 auto 28px;
+}
+.election-steps{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+}
+.election-step{
+background:#f8fbf9;
+border:1px solid #e4eee7;
+border-radius:16px;
+padding:24px;
+transition:.3s;
+}
+.election-step:hover{
+transform:translateY(-4px);
+border-color:#b9ddc5;
+box-shadow:var(--shadow);
+}
+.election-step-number{
+width:42px;
+height:42px;
+display:grid;
+place-items:center;
+background:var(--light);
+color:var(--green);
+border-radius:12px;
+font-size:17px;
+font-weight:900;
+margin-bottom:15px;
+}
+.election-step h3{
+color:var(--dark);
+font-size:17px;
+margin-bottom:10px;
+}
+.election-step p{
+color:var(--muted);
+font-size:13px;
+}
+.registration-period{
+display:flex;
+align-items:center;
+gap:14px;
+background:#edf7f0;
+border:1px solid #d5eadc;
+border-radius:14px;
+padding:17px 20px;
+margin:22px 0;
+}
+.registration-period i{
+font-size:25px;
+color:var(--green);
+}
+.registration-period strong{
+display:block;
+color:var(--dark);
+font-size:14px;
+}
+.registration-period span{
+display:block;
+color:var(--muted);
+font-size:12px;
+}
+.election-action{
+text-align:center;
+margin-top:25px;
+}
+.election-action .btn{
+gap:10px;
+}
+.election-note{
+margin-top:20px;
+padding:14px 17px;
+border-right:4px solid #8bcba2;
+background:#f6faf7;
+border-radius:9px;
+color:#647168;
+font-size:12px;
+}
 
 /* الرؤية والرسالة */
 .vision-section,.local-section{background:rgba(255,255,255,.88)}
@@ -682,6 +776,9 @@ section{padding:65px 0}
 .form-card{padding:22px}
 .social-links{flex-direction:column}
 .social-link{width:100%;max-width:300px}
+.election-card{padding:22px}
+.election-steps{grid-template-columns:1fr}
+.registration-period{align-items:flex-start}
 .hero::after{
 width:220px;
 height:220px;
@@ -724,6 +821,7 @@ background-size:140px 140px
 <ul class="nav-links">
 <li><a href="#home">الرئيسية</a></li>
 <li><a href="#about">من أنا؟</a></li>
+<li><a href="#election">إجراءات الانتخابات</a></li>
 <li><a href="#vision">الرؤية والرسالة</a></li>
 <li><a href="#program">البرنامج</a></li>
 <li><a href="#municipalities">البلديات</a></li>
@@ -806,6 +904,65 @@ loading="eager">
 <li>عضو مجلس الإدارة بالمدرسة الوطنية العليا للمناجمنت، القليعة، خلال 2025–2026.</li>
 <li>منظم أحداث وطنية ووزارية.</li>
 </ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- قسم التسجيل والتصويت -->
+<section class="election-section" id="election">
+<div class="container">
+<div class="section-heading">
+<span class="section-label">معلومات انتخابية</span>
+<h2>كيف تتم المشاركة في الانتخابات؟</h2>
+<p>معلومات حول مرحلة التسجيل الأولي والخطوة اللاحقة المتعلقة بالتصويت.</p>
+</div>
+
+<div class="election-card">
+<p class="election-intro">
+وفقاً للمعلومات المتعلقة بالعملية الانتخابية، تمر المشاركة بمرحلة التسجيل الأولي عبر المنصة الإلكترونية الرسمية للمجلس الأعلى للشباب، على أن تتم عملية التصويت حضورياً في مرحلة لاحقة.
+</p>
+
+<div class="election-steps">
+<div class="election-step">
+<div class="election-step-number">01</div>
+<h3>التسجيل الأولي عبر المنصة</h3>
+<p>
+يتعين على الراغبين في المشاركة القيام بالتسجيل الأولي عبر المنصة الإلكترونية الرسمية المخصصة للعملية الانتخابية التابعة للمجلس الأعلى للشباب.
+</p>
+</div>
+
+<div class="election-step">
+<div class="election-step-number">02</div>
+<h3>التصويت الحضوري لاحقاً</h3>
+<p>
+بعد مرحلة التسجيل الأولي، تتم عملية التصويت حضورياً وفق المواعيد والإجراءات والتنظيمات التي يعلن عنها المجلس الأعلى للشباب والجهات المعنية.
+</p>
+</div>
+</div>
+
+<div class="registration-period">
+<i class="fa-regular fa-calendar-days"></i>
+<div>
+<strong>فترة التسجيلات الأولية</strong>
+<span>حدد المجلس الأعلى للشباب انطلاق التسجيلات ابتداءً من 22 ديسمبر 2026، لمدة 15 يوماً كاملة.</span>
+</div>
+</div>
+
+<div class="election-action">
+<a
+href="https://election.csj.gov.dz/api/auth/oneaccess/start"
+target="_blank"
+rel="noopener noreferrer"
+class="btn btn-primary">
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+الولوج إلى منصة التسجيل الرسمية
+</a>
+</div>
+
+<div class="election-note">
+<strong>تنبيه مهم:</strong>
+التسجيل عبر المنصة الإلكترونية هو إجراء أولي للمشاركة، ولا يعني إتمام عملية التصويت إلكترونياً. التصويت سيكون حضورياً لاحقاً، وفق التفاصيل الرسمية التي يعلن عنها المجلس الأعلى للشباب.
 </div>
 </div>
 </div>
@@ -1124,6 +1281,7 @@ loading="eager">
 <div class="footer-links">
 <a href="#home">الرئيسية</a>
 <a href="#about">من أنا؟</a>
+<a href="#election">إجراءات الانتخابات</a>
 <a href="#program">البرنامج</a>
 <a href="#municipalities">البلديات</a>
 <a href="#participation">شاركنا رأيك</a>
@@ -1243,7 +1401,7 @@ submitButton.textContent='إرسال المساهمة';
 /* حركات ظهور العناصر أثناء التصفح */
 document.addEventListener('DOMContentLoaded',function(){
 const revealElements=document.querySelectorAll(
-'.section-heading,.info-card,.vision-card,.principle,.program-item,.district-card,.local-box,.roadmap-item,.form-card,.contact-card,.program-intro'
+'.section-heading,.info-card,.vision-card,.principle,.program-item,.district-card,.local-box,.roadmap-item,.form-card,.contact-card,.program-intro,.election-card,.election-step'
 );
 
 if(!('IntersectionObserver' in window))return;

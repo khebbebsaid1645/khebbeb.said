@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,178 +11,188 @@
 
     <meta name="description" content="المنصة التعريفية للمترشح خباب سعيد لعضوية المجلس الأعلى للشباب عن بلدية وولاية ميلة.">
 
-<style>
-/* إعدادات عامة */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    <style>
 
-html {
-    scroll-behavior: smooth;
-}
+        /* إعدادات عامة */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #ffffff;
-    color: #18263b;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-.container {
-    width: 90%;
-    max-width: 1250px;
-    margin: auto;
-}
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #18263b;
+        }
 
-/* الشريط العلوي */
-.site-header {
-    background: #10233f;
-    color: #ffffff;
-    padding: 18px 0;
-    border-bottom: 3px solid #c9a45c;
-}
+        .container {
+            width: 90%;
+            max-width: 1250px;
+            margin: auto;
+        }
 
-.nav-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-}
+        /* الشريط العلوي */
+        .site-header {
+            background: #10233f;
+            color: #ffffff;
+            padding: 18px 0;
+            border-bottom: 3px solid #c9a45c;
+        }
 
-/* الهوية */
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    color: #ffffff;
-    flex-shrink: 0;
-}
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
 
-.brand-mark {
-    width: 48px;
-    height: 48px;
-    border: 1px solid #c9a45c;
-    color: #c9a45c;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    font-weight: bold;
-}
+        /* الهوية */
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: #ffffff;
+            flex-shrink: 0;
+        }
 
-.brand-text {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
+        .brand-mark {
+            width: 48px;
+            height: 48px;
+            border: 1px solid #c9a45c;
+            color: #c9a45c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+        }
 
-.brand-text strong {
-    font-size: 17px;
-}
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
 
-.brand-text small {
-    color: #cbd3df;
-    font-size: 11px;
-}
+        .brand-text strong {
+            font-size: 17px;
+        }
 
-/* روابط القائمة */
-.main-nav {
-    display: flex;
-    align-items: center;
-    gap: 22px;
-}
+        .brand-text small {
+            color: #cbd3df;
+            font-size: 11px;
+        }
 
-.main-nav a {
-    color: #e8edf4;
-    text-decoration: none;
-    font-size: 13px;
-    transition: color 0.3s;
-}
+        /* روابط القائمة */
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
 
-.main-nav a:hover {
-    color: #c9a45c;
-}
+        .main-nav a {
+            color: #e8edf4;
+            text-decoration: none;
+            font-size: 13px;
+            transition: color 0.3s;
+        }
 
-/* الزر */
-.nav-button {
-    background: #c9a45c;
-    color: #10233f;
-    padding: 12px 18px;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-    white-space: nowrap;
-    transition: background 0.3s;
-}
+        .main-nav a:hover {
+            color: #c9a45c;
+        }
 
-.nav-button:hover {
-    background: #e0c17e;
-}
+        /* الزر */
+        .nav-button {
+            background: #c9a45c;
+            color: #10233f;
+            padding: 12px 18px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            white-space: nowrap;
+            transition: background 0.3s;
+        }
 
-/* توافق الشريط مع الهاتف */
-@media (max-width: 900px) {
-    .nav-container {
-        flex-wrap: wrap;
-    }
+        .nav-button:hover {
+            background: #e0c17e;
+        }
 
-    .main-nav {
-        width: 100%;
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-}
+        /* توافق الشريط مع الهاتف */
+        @media (max-width: 900px) {
+            .nav-container {
+                flex-wrap: wrap;
+            }
 
-@media (max-width: 600px) {
-    .nav-button {
-        display: none;
-    }
+            .main-nav {
+                width: 100%;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+        }
 
-    .main-nav a {
-        font-size: 12px;
-    }
-}
-</style>
+        @media (max-width: 600px) {
+            .nav-button {
+                display: none;
+            }
+
+            .main-nav a {
+                font-size: 12px;
+            }
+        }
+
+    </style>
 </head>
 
 <body>
 
+    <!-- الشريط العلوي -->
+    <header class="site-header">
 
-<header class="site-header">
-    <div class="container nav-container">
+        <div class="container nav-container">
 
-        <a href="#" class="brand">
-            <span class="brand-mark">KS</span>
-            <span class="brand-text">
-                <strong>خباب سعيد</strong>
-                <small>المجلس الأعلى للشباب</small>
-            </span>
-        </a>
+            <a href="#" class="brand">
 
-        <nav class="main-nav">
-            <a href="#home">الرئيسية</a>
-            <a href="#about">من أنا؟</a>
-            <a href="#vision">الرؤية والرسالة</a>
-            <a href="#program">البرنامج الانتخابي</a>
-            <a href="#mila">ولاية ميلة</a>
-            <a href="#contact">اتصل بنا</a>
-        </nav>
+                <span class="brand-mark">KS</span>
 
-        <a href="#program" class="nav-button">
-            اكتشف البرنامج
-        </a>
+                <span class="brand-text">
+                    <strong>خباب سعيد</strong>
+                    <small>المجلس الأعلى للشباب</small>
+                </span>
 
-    </div>
-</header>
+            </a>
 
+            <nav class="main-nav">
 
+                <a href="#home">الرئيسية</a>
+                <a href="#about">من أنا؟</a>
+                <a href="#vision">الرؤية والرسالة</a>
+                <a href="#program">البرنامج الانتخابي</a>
+                <a href="#mila">ولاية ميلة</a>
+                <a href="#contact">اتصل بنا</a>
+
+            </nav>
+
+            <a href="#program" class="nav-button">
+                اكتشف البرنامج
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- المحتوى الرئيسي -->
     <main>
-        
+
     </main>
 
+    <!-- تذييل الموقع -->
     <footer>
-        
+
     </footer>
 
 </body>

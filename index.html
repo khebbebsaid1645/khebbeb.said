@@ -145,6 +145,194 @@
             }
         }
 
+        /* الواجهة الرئيسية */
+        .hero {
+            min-height: 570px;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(120deg, #f7f8fa 0%, #ffffff 65%, #f1f3f6 100%);
+            padding: 85px 0;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero-label {
+            display: inline-block;
+            color: #a17c37;
+            background: #f5efdf;
+            padding: 10px 16px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            border-right: 3px solid #c9a45c;
+        }
+
+        .hero h1 {
+            color: #10233f;
+            font-size: 46px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 span {
+            color: #b18b47;
+        }
+
+        .hero-subtitle {
+            color: #475569;
+            font-size: 19px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 2;
+            margin-bottom: 30px;
+            max-width: 620px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .hero-primary,
+        .hero-secondary {
+            display: inline-block;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .hero-primary {
+            background: #10233f;
+            color: #ffffff;
+            border: 1px solid #10233f;
+        }
+
+        .hero-primary:hover {
+            background: #1b385e;
+        }
+
+        .hero-secondary {
+            color: #10233f;
+            border: 1px solid #c9a45c;
+            background: transparent;
+        }
+
+        .hero-secondary:hover {
+            background: #f5efdf;
+        }
+
+        /* العنصر البصري */
+        .hero-visual {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-card {
+            width: 310px;
+            min-height: 350px;
+            background: #10233f;
+            color: #ffffff;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border-bottom: 5px solid #c9a45c;
+            box-shadow: 0 20px 50px rgba(16, 35, 63, 0.15);
+            position: relative;
+        }
+
+        .hero-card-mark {
+            color: #c9a45c;
+            font-size: 54px;
+            font-weight: bold;
+            border: 1px solid rgba(201, 164, 92, 0.6);
+            width: 90px;
+            height: 90px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-card small {
+            color: #cbd3df;
+            line-height: 1.8;
+        }
+
+        .hero-card h2 {
+            font-size: 25px;
+            margin: 12px 0;
+        }
+
+        .hero-card-line {
+            width: 55px;
+            height: 3px;
+            background: #c9a45c;
+            margin-bottom: 15px;
+        }
+
+        /* الهاتف */
+        @media (max-width: 900px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .hero-content {
+                text-align: center;
+                margin: auto;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .hero-visual {
+                order: -1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 55px 0;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .hero-description {
+                font-size: 14px;
+            }
+
+            .hero-card {
+                width: 270px;
+                min-height: 310px;
+            }
+        }
+
     </style>
 </head>
 

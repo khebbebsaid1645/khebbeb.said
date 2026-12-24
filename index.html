@@ -10,9 +10,139 @@
 
     <meta name="description" content="المنصة التعريفية للمترشح خباب سعيد لعضوية المجلس الأعلى للشباب عن بلدية وولاية ميلة.">
 
-    <style>
-        
-    </style>
+
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #18263b;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* الشريط العلوي */
+.site-header {
+    background: #10233f;
+    color: #ffffff;
+    padding: 18px 0;
+    border-bottom: 3px solid #c9a45c;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* الهوية */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.brand-mark {
+    width: 48px;
+    height: 48px;
+    border: 1px solid #c9a45c;
+    color: #c9a45c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.brand-text strong {
+    font-size: 17px;
+}
+
+.brand-text small {
+    color: #cbd3df;
+    font-size: 11px;
+}
+
+/* روابط القائمة */
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.main-nav a {
+    color: #e8edf4;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: #c9a45c;
+}
+
+/* الزر */
+.nav-button {
+    background: #c9a45c;
+    color: #10233f;
+    padding: 12px 18px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.nav-button:hover {
+    background: #e0c17e;
+}
+
+/* توافق الشريط مع الهاتف */
+@media (max-width: 900px) {
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    .main-nav {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-button {
+        display: none;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+}
+
 </head>
 
 <body>

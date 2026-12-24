@@ -333,6 +333,133 @@
             }
         }
 
+        /* قسم من أنا */
+        .about-section {
+            padding: 90px 0;
+            background: #ffffff;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 55px;
+        }
+
+        .section-heading span {
+            color: #b18b47;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .section-heading h2 {
+            color: #10233f;
+            font-size: 34px;
+            margin: 14px 0;
+        }
+
+        .section-heading p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .about-identity {
+            background: #10233f;
+            padding: 40px 30px;
+            color: #ffffff;
+            border-bottom: 4px solid #c9a45c;
+        }
+
+        .about-monogram {
+            width: 100px;
+            height: 100px;
+            border: 1px solid #c9a45c;
+            color: #c9a45c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .about-identity h3 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .about-identity p {
+            color: #cbd3df;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .about-content h3 {
+            color: #10233f;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .about-content > p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 2.1;
+            margin-bottom: 25px;
+        }
+
+        .about-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .about-detail {
+            padding: 18px;
+            background: #f7f8fa;
+            border-right: 3px solid #c9a45c;
+        }
+
+        .about-detail strong {
+            display: block;
+            color: #10233f;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .about-detail span {
+            color: #64748b;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 800px) {
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .section-heading h2 {
+                font-size: 28px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .about-section {
+                padding: 60px 0;
+            }
+
+            .about-details {
+                grid-template-columns: 1fr;
+            }
+        }
+
     </style>
 </head>
 
@@ -438,6 +565,77 @@
                         <small>
                             الرؤية · المشاركة · الحوار · المتابعة
                         </small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- قسم من أنا -->
+    <section class="about-section" id="about">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>ABOUT THE CANDIDATE</span>
+                <h2>من أنا؟</h2>
+                <p>
+                    تعرف على المترشح وصفته ومجال تمثيله.
+                </p>
+            </div>
+
+            <div class="about-container">
+
+                <div class="about-identity">
+
+                    <div class="about-monogram">KS</div>
+
+                    <h3>خباب سعيد</h3>
+
+                    <p>
+                        مترشح لعضوية المجلس الأعلى للشباب
+                        عن بلدية وولاية ميلة.
+                    </p>
+
+                </div>
+
+                <div class="about-content">
+
+                    <h3>التعريف بالمترشح</h3>
+
+                    <p>
+                        هذه المنصة فضاء تعريفي لعرض البرنامج
+                        الانتخابي المحلي، والرؤية المقترحة
+                        لمرافقة قضايا الشباب عبر بلديات ولاية ميلة،
+                        إلى جانب إتاحة مساحة للحوار وتبادل المقترحات.
+                    </p>
+
+                    <div class="about-details">
+
+                        <div class="about-detail">
+                            <strong>الاسم واللقب</strong>
+                            <span>خباب سعيد</span>
+                        </div>
+
+                        <div class="about-detail">
+                            <strong>الصفة</strong>
+                            <span>مترشح لعضوية المجلس الأعلى للشباب</span>
+                        </div>
+
+                        <div class="about-detail">
+                            <strong>النطاق الجغرافي</strong>
+                            <span>بلدية وولاية ميلة</span>
+                        </div>
+
+                        <div class="about-detail">
+                            <strong>القائمة</strong>
+                            <span>قائمة الكفاءات الوطنية</span>
+                        </div>
+
                     </div>
 
                 </div>

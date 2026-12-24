@@ -1,658 +1,431 @@
 
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#10233f">
-
-    <title>خباب سعيد | المجلس الأعلى للشباب</title>
-
-    <meta name="description" content="المنصة التعريفية للمترشح خباب سعيد لعضوية المجلس الأعلى للشباب عن بلدية وولاية ميلة.">
-
-    <style>
-
-        /* إعدادات عامة */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #ffffff;
-            color: #18263b;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1250px;
-            margin: auto;
-        }
-
-        /* الشريط العلوي */
-        .site-header {
-            background: #10233f;
-            color: #ffffff;
-            padding: 18px 0;
-            border-bottom: 3px solid #c9a45c;
-        }
-
-        .nav-container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 25px;
-        }
-
-        /* الهوية */
-        .brand {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: #ffffff;
-            flex-shrink: 0;
-        }
-
-        .brand-mark {
-            width: 48px;
-            height: 48px;
-            border: 1px solid #c9a45c;
-            color: #c9a45c;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 18px;
-            font-weight: bold;
-        }
-
-        .brand-text {
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-
-        .brand-text strong {
-            font-size: 17px;
-        }
-
-        .brand-text small {
-            color: #cbd3df;
-            font-size: 11px;
-        }
-
-        /* روابط القائمة */
-        .main-nav {
-            display: flex;
-            align-items: center;
-            gap: 22px;
-        }
-
-        .main-nav a {
-            color: #e8edf4;
-            text-decoration: none;
-            font-size: 13px;
-            transition: color 0.3s;
-        }
-
-        .main-nav a:hover {
-            color: #c9a45c;
-        }
-
-        /* الزر */
-        .nav-button {
-            background: #c9a45c;
-            color: #10233f;
-            padding: 12px 18px;
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: bold;
-            white-space: nowrap;
-            transition: background 0.3s;
-        }
-
-        .nav-button:hover {
-            background: #e0c17e;
-        }
-
-        /* توافق الشريط مع الهاتف */
-        @media (max-width: 900px) {
-            .nav-container {
-                flex-wrap: wrap;
-            }
-
-            .main-nav {
-                width: 100%;
-                flex-wrap: wrap;
-                gap: 15px;
-            }
-        }
-
-        @media (max-width: 600px) {
-            .nav-button {
-                display: none;
-            }
-
-            .main-nav a {
-                font-size: 12px;
-            }
-        }
-
-        /* الواجهة الرئيسية */
-        .hero {
-            min-height: 570px;
-            display: flex;
-            align-items: center;
-            background: linear-gradient(120deg, #f7f8fa 0%, #ffffff 65%, #f1f3f6 100%);
-            padding: 85px 0;
-            overflow: hidden;
-        }
-
-        .hero-container {
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            align-items: center;
-            gap: 60px;
-        }
-
-        .hero-content {
-            max-width: 700px;
-        }
-
-        .hero-label {
-            display: inline-block;
-            color: #a17c37;
-            background: #f5efdf;
-            padding: 10px 16px;
-            font-size: 13px;
-            font-weight: bold;
-            margin-bottom: 25px;
-            border-right: 3px solid #c9a45c;
-        }
-
-        .hero h1 {
-            color: #10233f;
-            font-size: 46px;
-            line-height: 1.5;
-            margin-bottom: 12px;
-        }
-
-        .hero h1 span {
-            color: #b18b47;
-        }
-
-        .hero-subtitle {
-            color: #475569;
-            font-size: 19px;
-            line-height: 1.9;
-            margin-bottom: 20px;
-        }
-
-        .hero-description {
-            color: #64748b;
-            font-size: 15px;
-            line-height: 2;
-            margin-bottom: 30px;
-            max-width: 620px;
-        }
-
-        .hero-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 14px;
-        }
-
-        .hero-primary,
-        .hero-secondary {
-            display: inline-block;
-            padding: 15px 25px;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
-
-        .hero-primary {
-            background: #10233f;
-            color: #ffffff;
-            border: 1px solid #10233f;
-        }
-
-        .hero-primary:hover {
-            background: #1b385e;
-        }
-
-        .hero-secondary {
-            color: #10233f;
-            border: 1px solid #c9a45c;
-            background: transparent;
-        }
-
-        .hero-secondary:hover {
-            background: #f5efdf;
-        }
-
-        /* العنصر البصري */
-        .hero-visual {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .hero-card {
-            width: 310px;
-            min-height: 350px;
-            background: #10233f;
-            color: #ffffff;
-            padding: 35px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            border-bottom: 5px solid #c9a45c;
-            box-shadow: 0 20px 50px rgba(16, 35, 63, 0.15);
-            position: relative;
-        }
-
-        .hero-card-mark {
-            color: #c9a45c;
-            font-size: 54px;
-            font-weight: bold;
-            border: 1px solid rgba(201, 164, 92, 0.6);
-            width: 90px;
-            height: 90px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .hero-card small {
-            color: #cbd3df;
-            line-height: 1.8;
-        }
-
-        .hero-card h2 {
-            font-size: 25px;
-            margin: 12px 0;
-        }
-
-        .hero-card-line {
-            width: 55px;
-            height: 3px;
-            background: #c9a45c;
-            margin-bottom: 15px;
-        }
-
-        /* الهاتف */
-        @media (max-width: 900px) {
-            .hero-container {
-                grid-template-columns: 1fr;
-                gap: 45px;
-            }
-
-            .hero-content {
-                text-align: center;
-                margin: auto;
-            }
-
-            .hero-actions {
-                justify-content: center;
-            }
-
-            .hero-visual {
-                order: -1;
-            }
-        }
-
-        @media (max-width: 600px) {
-            .hero {
-                padding: 55px 0;
-            }
-
-            .hero h1 {
-                font-size: 34px;
-            }
-
-            .hero-subtitle {
-                font-size: 16px;
-            }
-
-            .hero-description {
-                font-size: 14px;
-            }
-
-            .hero-card {
-                width: 270px;
-                min-height: 310px;
-            }
-        }
-
-        /* قسم من أنا */
-        .about-section {
-            padding: 90px 0;
-            background: #ffffff;
-        }
-
-        .section-heading {
-            text-align: center;
-            margin-bottom: 55px;
-        }
-
-        .section-heading span {
-            color: #b18b47;
-            font-size: 13px;
-            font-weight: bold;
-            letter-spacing: 1px;
-        }
-
-        .section-heading h2 {
-            color: #10233f;
-            font-size: 34px;
-            margin: 14px 0;
-        }
-
-        .section-heading p {
-            color: #64748b;
-            font-size: 15px;
-            line-height: 1.9;
-        }
-
-        .about-container {
-            display: grid;
-            grid-template-columns: 0.85fr 1.15fr;
-            gap: 55px;
-            align-items: center;
-        }
-
-        .about-identity {
-            background: #10233f;
-            padding: 40px 30px;
-            color: #ffffff;
-            border-bottom: 4px solid #c9a45c;
-        }
-
-        .about-monogram {
-            width: 100px;
-            height: 100px;
-            border: 1px solid #c9a45c;
-            color: #c9a45c;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 36px;
-            font-weight: bold;
-            margin-bottom: 25px;
-        }
-
-        .about-identity h3 {
-            font-size: 25px;
-            margin-bottom: 12px;
-        }
-
-        .about-identity p {
-            color: #cbd3df;
-            font-size: 14px;
-            line-height: 2;
-        }
-
-        .about-content h3 {
-            color: #10233f;
-            font-size: 25px;
-            margin-bottom: 20px;
-        }
-
-        .about-content > p {
-            color: #64748b;
-            font-size: 15px;
-            line-height: 2.1;
-            margin-bottom: 25px;
-        }
-
-        .about-details {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-        }
-
-        .about-detail {
-            padding: 18px;
-            background: #f7f8fa;
-            border-right: 3px solid #c9a45c;
-        }
-
-        .about-detail strong {
-            display: block;
-            color: #10233f;
-            font-size: 14px;
-            margin-bottom: 8px;
-        }
-
-        .about-detail span {
-            color: #64748b;
-            font-size: 13px;
-            line-height: 1.8;
-        }
-
-        @media (max-width: 800px) {
-            .about-container {
-                grid-template-columns: 1fr;
-                gap: 30px;
-            }
-
-            .section-heading h2 {
-                font-size: 28px;
-            }
-        }
-
-        @media (max-width: 500px) {
-            .about-section {
-                padding: 60px 0;
-            }
-
-            .about-details {
-                grid-template-columns: 1fr;
-            }
-        }
-
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10233f">
+<title>خباب سعيد | المجلس الأعلى للشباب</title>
+<meta name="description" content="المنصة التعريفية للمترشح خباب سعيد لعضوية المجلس الأعلى للشباب عن بلدية وولاية ميلة.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Arial,sans-serif;background:#fff;color:#18263b;line-height:1.7}
+.container{width:90%;max-width:1250px;margin:auto}
+
+/* HEADER */
+.site-header{background:#10233f;color:white;padding:16px 0;border-bottom:3px solid #c9a45c;position:sticky;top:0;z-index:100}
+.nav-container{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:white;flex-shrink:0}
+.brand-mark{width:46px;height:46px;border:1px solid #c9a45c;color:#c9a45c;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:18px}
+.brand-text{display:flex;flex-direction:column;gap:3px}
+.brand-text strong{font-size:16px}
+.brand-text small{font-size:10px;color:#cbd3df}
+.main-nav{display:flex;align-items:center;gap:19px;flex-wrap:wrap}
+.main-nav a{color:#e8edf4;text-decoration:none;font-size:12px;transition:.3s}
+.main-nav a:hover{color:#c9a45c}
+.nav-button{background:#c9a45c;color:#10233f;padding:11px 16px;text-decoration:none;font-size:12px;font-weight:bold;white-space:nowrap}
+
+/* HERO */
+.hero{min-height:550px;display:flex;align-items:center;background:linear-gradient(120deg,#f7f8fa,#fff 65%,#f1f3f6);padding:75px 0}
+.hero-container{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:60px}
+.hero-content{max-width:700px}
+.hero-label{display:inline-block;color:#a17c37;background:#f5efdf;padding:9px 15px;font-size:12px;font-weight:bold;margin-bottom:22px;border-right:3px solid #c9a45c}
+.hero h1{color:#10233f;font-size:48px;line-height:1.5;margin-bottom:10px}
+.hero h1 span{color:#b18b47}
+.hero-subtitle{color:#475569;font-size:18px;line-height:1.9;margin-bottom:18px}
+.hero-description{color:#64748b;font-size:14px;line-height:2;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+.hero-primary,.hero-secondary{display:inline-block;padding:13px 22px;text-decoration:none;font-size:13px;font-weight:bold;transition:.3s}
+.hero-primary{background:#10233f;color:white;border:1px solid #10233f}
+.hero-primary:hover{background:#1b385e}
+.hero-secondary{color:#10233f;border:1px solid #c9a45c}
+.hero-secondary:hover{background:#f5efdf}
+.hero-visual{display:flex;justify-content:center;align-items:center}
+.hero-card{width:310px;min-height:350px;background:#10233f;color:white;padding:35px;display:flex;flex-direction:column;justify-content:space-between;border-bottom:5px solid #c9a45c;box-shadow:0 20px 50px #10233f20}
+.hero-card-mark{color:#c9a45c;font-size:54px;font-weight:bold;border:1px solid #c9a45c;width:90px;height:90px;display:flex;justify-content:center;align-items:center}
+.hero-card small{color:#cbd3df;line-height:1.8}
+.hero-card h2{font-size:25px;margin:10px 0}
+.hero-card-line{width:55px;height:3px;background:#c9a45c;margin-bottom:15px}
+
+/* COMMON SECTION */
+.section{padding:85px 0}
+.section-heading{text-align:center;margin-bottom:48px}
+.section-heading>span{color:#b18b47;font-size:12px;font-weight:bold;letter-spacing:1px}
+.section-heading h2{color:#10233f;font-size:32px;margin:12px 0}
+.section-heading p{color:#64748b;font-size:14px;line-height:1.9}
+
+/* ABOUT */
+.about-section{background:white}
+.about-container{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:center}
+.about-identity{background:#10233f;padding:38px 30px;color:white;border-bottom:4px solid #c9a45c}
+.about-monogram{width:95px;height:95px;border:1px solid #c9a45c;color:#c9a45c;display:flex;align-items:center;justify-content:center;font-size:35px;font-weight:bold;margin-bottom:22px}
+.about-identity h3{font-size:24px;margin-bottom:10px}
+.about-identity p{color:#cbd3df;font-size:14px;line-height:2}
+.about-content h3{color:#10233f;font-size:24px;margin-bottom:16px}
+.about-content>p{color:#64748b;font-size:14px;line-height:2.1;margin-bottom:22px}
+.about-details{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.about-detail{padding:16px;background:#f7f8fa;border-right:3px solid #c9a45c}
+.about-detail strong{display:block;color:#10233f;font-size:13px;margin-bottom:5px}
+.about-detail span{color:#64748b;font-size:12px}
+
+/* VISION */
+.vision-section{background:#f5f7fa}
+.vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:60px}
+.vision-card{background:white;padding:32px;border-top:4px solid #c9a45c;box-shadow:0 8px 30px #10233f0d}
+.vision-number{color:#b18b47;font-size:12px;font-weight:bold;margin-bottom:14px}
+.vision-card h3{color:#10233f;font-size:23px;margin-bottom:15px}
+.vision-card p{color:#64748b;font-size:14px;line-height:2.1}
+.principles-heading{text-align:center;margin-bottom:30px}
+.principles-heading h3{color:#10233f;font-size:25px;margin-bottom:8px}
+.principles-heading p{color:#64748b;font-size:13px}
+.principles-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.principle-card{background:white;padding:20px 16px;border:1px solid #e8ebf0;min-height:135px;transition:.3s}
+.principle-card:hover{transform:translateY(-4px);border-color:#c9a45c}
+.principle-card span{display:block;color:#b18b47;font-size:21px;font-weight:bold;margin-bottom:12px}
+.principle-card h4{color:#10233f;font-size:13px;line-height:1.8}
+
+/* PROGRAM */
+.program-section{background:white}
+.program-intro{max-width:850px;margin:-20px auto 38px;text-align:center;color:#64748b;font-size:14px;line-height:2}
+.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.program-card{background:#fff;border:1px solid #e6eaf0;border-bottom:3px solid #c9a45c;padding:22px;transition:.3s}
+.program-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #10233f10}
+.program-card summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;gap:13px}
+.program-card summary::-webkit-details-marker{display:none}
+.axis-number{flex-shrink:0;width:37px;height:37px;background:#10233f;color:#c9a45c;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:bold}
+.axis-title{color:#10233f;font-size:14px;font-weight:bold;line-height:1.8;flex:1}
+.axis-toggle{color:#b18b47;font-size:20px;line-height:1}
+.program-card[open] .axis-toggle{transform:rotate(45deg)}
+.axis-description{color:#64748b;font-size:13px;line-height:2;margin-top:18px;padding-top:14px;border-top:1px solid #edf0f4}
+.axis-note{color:#a17c37;font-size:11px;margin-top:10px}
+
+/* FOOTER */
+.site-footer{background:#10233f;color:white;padding:35px 0;border-top:3px solid #c9a45c}
+.footer-content{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-content strong{font-size:16px}
+.footer-content p{font-size:12px;color:#cbd3df;margin-top:5px}
+.footer-copy{font-size:11px;color:#cbd3df}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+ .nav-container{flex-wrap:wrap}
+ .main-nav{order:3;width:100%;gap:14px}
+ .program-grid{grid-template-columns:repeat(2,1fr)}
+ .principles-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:800px){
+ .hero-container{grid-template-columns:1fr;gap:35px}
+ .hero-content{text-align:center;margin:auto}
+ .hero-actions{justify-content:center}
+ .hero-visual{order:-1}
+ .about-container{grid-template-columns:1fr;gap:25px}
+ .vision-grid{grid-template-columns:1fr}
+}
+@media(max-width:550px){
+ .container{width:92%}
+ .section{padding:60px 0}
+ .hero{padding:50px 0}
+ .hero h1{font-size:36px}
+ .hero-subtitle{font-size:16px}
+ .hero-card{width:260px;min-height:290px}
+ .nav-button{display:none}
+ .main-nav{gap:12px}
+ .main-nav a{font-size:11px}
+ .about-details{grid-template-columns:1fr}
+ .principles-grid{grid-template-columns:repeat(2,1fr)}
+ .program-grid{grid-template-columns:1fr}
+ .section-heading h2{font-size:27px}
+ .footer-content{flex-direction:column;text-align:center}
+}
+</style>
 </head>
 
 <body>
 
-    <!-- الشريط العلوي -->
-    <header class="site-header">
+<header class="site-header">
+ <div class="container nav-container">
+  <a href="#home" class="brand">
+   <span class="brand-mark">KS</span>
+   <span class="brand-text">
+    <strong>خباب سعيد</strong>
+    <small>المجلس الأعلى للشباب</small>
+   </span>
+  </a>
 
-        <div class="container nav-container">
+  <nav class="main-nav">
+   <a href="#home">الرئيسية</a>
+   <a href="#about">من أنا؟</a>
+   <a href="#vision">الرؤية والرسالة</a>
+   <a href="#program">البرنامج الانتخابي</a>
+   <a href="#contact">اتصل بنا</a>
+  </nav>
 
-            <a href="#" class="brand">
-
-                <span class="brand-mark">KS</span>
-
-                <span class="brand-text">
-                    <strong>خباب سعيد</strong>
-                    <small>المجلس الأعلى للشباب</small>
-                </span>
-
-            </a>
-
-            <nav class="main-nav">
-
-                <a href="#home">الرئيسية</a>
-                <a href="#about">من أنا؟</a>
-                <a href="#vision">الرؤية والرسالة</a>
-                <a href="#program">البرنامج الانتخابي</a>
-                <a href="#mila">ولاية ميلة</a>
-                <a href="#contact">اتصل بنا</a>
-
-            </nav>
-
-            <a href="#program" class="nav-button">
-                اكتشف البرنامج
-            </a>
-
-        </div>
-
-    </header>
-
-    <!-- المحتوى الرئيسي -->
+  <a href="#program" class="nav-button">اكتشف البرنامج</a>
+ </div>
+</header>
 
 <main>
 
-    <section class="hero" id="home">
+<!-- HOME -->
+<section class="hero" id="home">
+ <div class="container hero-container">
+  <div class="hero-content">
+   <div class="hero-label">منصة تعريفية وتشاركية</div>
+   <h1>خباب <span>سعيد</span></h1>
+   <p class="hero-subtitle">
+    مرشح لعضوية المجلس الأعلى للشباب<br>
+    عن بلدية وولاية ميلة
+   </p>
+   <p class="hero-description">
+    فضاء للتعريف بالرؤية والبرنامج الانتخابي،
+    وفتح المجال أمام شباب ولاية ميلة للمشاركة
+    في طرح الانشغالات والأفكار والمقترحات.
+   </p>
+   <div class="hero-actions">
+    <a href="#program" class="hero-primary">اكتشف البرنامج الانتخابي</a>
+    <a href="#about" class="hero-secondary">تعرف عليّ</a>
+   </div>
+  </div>
 
-        <div class="container hero-container">
+  <div class="hero-visual">
+   <div class="hero-card">
+    <div class="hero-card-mark">KS</div>
+    <div>
+     <div class="hero-card-line"></div>
+     <small>المجلس الأعلى للشباب</small>
+     <h2>شباب ميلة</h2>
+     <small>الرؤية · المشاركة · الحوار · المتابعة</small>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
 
-            <div class="hero-content">
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+ <div class="container">
+  <div class="section-heading">
+   <span>ABOUT THE CANDIDATE</span>
+   <h2>من أنا؟</h2>
+   <p>تعرف على المترشح وصفته ومجال تمثيله.</p>
+  </div>
 
-                <div class="hero-label">
-                    منصة تعريفية وتشاركية
-                </div>
+  <div class="about-container">
+   <div class="about-identity">
+    <div class="about-monogram">KS</div>
+    <h3>خباب سعيد</h3>
+    <p>مترشح لعضوية المجلس الأعلى للشباب عن بلدية وولاية ميلة.</p>
+   </div>
 
-                <h1>
-                    خباب <span>سعيد</span>
-                </h1>
+   <div class="about-content">
+    <h3>التعريف بالمترشح</h3>
+    <p>
+     هذه المنصة فضاء تعريفي لعرض البرنامج الانتخابي المحلي،
+     والرؤية المقترحة لمرافقة قضايا الشباب عبر بلديات ولاية ميلة،
+     إلى جانب إتاحة مساحة للحوار وتبادل المقترحات.
+    </p>
 
-                <p class="hero-subtitle">
-                    مرشح لعضوية المجلس الأعلى للشباب
-                    عن بلدية وولاية ميلة
-                </p>
+    <div class="about-details">
+     <div class="about-detail">
+      <strong>الاسم واللقب</strong>
+      <span>خباب سعيد</span>
+     </div>
+     <div class="about-detail">
+      <strong>الصفة</strong>
+      <span>مترشح لعضوية المجلس الأعلى للشباب</span>
+     </div>
+     <div class="about-detail">
+      <strong>النطاق الجغرافي</strong>
+      <span>بلدية وولاية ميلة</span>
+     </div>
+     <div class="about-detail">
+      <strong>القائمة</strong>
+      <span>قائمة الكفاءات الوطنية</span>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
 
-                <p class="hero-description">
-                    فضاء للتعريف بالرؤية والبرنامج الانتخابي،
-                    وفتح المجال أمام شباب ولاية ميلة للمشاركة
-                    في طرح الانشغالات والأفكار والمقترحات.
-                </p>
+<!-- VISION -->
+<section class="section vision-section" id="vision">
+ <div class="container">
+  <div class="section-heading">
+   <span>OUR VISION & MISSION</span>
+   <h2>الرؤية والرسالة</h2>
+   <p>توجه واضح يقوم على المشاركة والتشاور والعمل المؤسساتي.</p>
+  </div>
 
-                <div class="hero-actions">
+  <div class="vision-grid">
+   <div class="vision-card">
+    <div class="vision-number">01 — رؤيتنا</div>
+    <h3>رؤية شبابية تشاركية</h3>
+    <p>
+     المساهمة في بناء فضاء ولائي شبابي تشاركي يجعل شباب ميلة
+     حاضراً في تشخيص احتياجاته، وصياغة الحلول، والمساهمة
+     في متابعة السياسات والبرامج الموجهة إليه.
+    </p>
+   </div>
 
-                    <a href="#program" class="hero-primary">
-                        اكتشف البرنامج الانتخابي
-                    </a>
+   <div class="vision-card">
+    <div class="vision-number">02 — رسالتنا</div>
+    <h3>صوت الشباب من المحلي إلى الوطني</h3>
+    <p>
+     نقل انشغالات شباب ولاية ميلة من المستوى المحلي إلى المستوى
+     الوطني، وتحويلها إلى مقترحات وتوصيات عملية مبنية على
+     الحوار والتشاور والمعطيات الميدانية.
+    </p>
+   </div>
+  </div>
 
-                    <a href="#about" class="hero-secondary">
-                        تعرف عليّ
-                    </a>
+  <div class="principles-heading">
+   <h3>المبادئ الأساسية</h3>
+   <p>عشرة مبادئ توجه العمل والممارسة المؤسساتية.</p>
+  </div>
 
-                </div>
+  <div class="principles-grid">
+   <div class="principle-card"><span>01</span><h4>المشاركة الشبابية الفعلية</h4></div>
+   <div class="principle-card"><span>02</span><h4>العدالة في تمثيل جميع بلديات الولاية</h4></div>
+   <div class="principle-card"><span>03</span><h4>تكافؤ الفرص بين الشباب</h4></div>
+   <div class="principle-card"><span>04</span><h4>الشفافية والمساءلة</h4></div>
+   <div class="principle-card"><span>05</span><h4>احترام التنوع المحلي</h4></div>
+   <div class="principle-card"><span>06</span><h4>الاعتماد على التشخيص الميداني</h4></div>
+   <div class="principle-card"><span>07</span><h4>العمل المؤسساتي والتشاوري</h4></div>
+   <div class="principle-card"><span>08</span><h4>الاستمرارية والتقييم</h4></div>
+   <div class="principle-card"><span>09</span><h4>تشجيع المبادرات والابتكار</h4></div>
+   <div class="principle-card"><span>10</span><h4>المسؤولية والعمل الجماعي</h4></div>
+  </div>
+ </div>
+</section>
 
-            </div>
+<!-- PROGRAM -->
+<section class="section program-section" id="program">
+ <div class="container">
+  <div class="section-heading">
+   <span>THE ELECTORAL PROGRAM</span>
+   <h2>البرنامج الانتخابي</h2>
+   <p>خمسة عشر محوراً استراتيجياً لقضايا شباب ولاية ميلة.</p>
+  </div>
 
-            <div class="hero-visual">
+  <p class="program-intro">
+   برنامج تشاوري وتفاعلي، قائم على تشخيص الاحتياجات المحلية،
+   وتحويل انشغالات الشباب إلى مقترحات وتوصيات قابلة للمتابعة.
+   اضغط على أي محور للاطلاع على مجال اهتمامه.
+  </p>
 
-                <div class="hero-card">
+  <div class="program-grid">
 
-                    <div class="hero-card-mark">
-                        KS
-                    </div>
+   <details class="program-card">
+    <summary><span class="axis-number">01</span><span class="axis-title">التشغيل والإدماج المهني وريادة الأعمال</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">دراسة فرص الإدماج المهني والاقتصادي، وربط التكوين باحتياجات سوق العمل المحلي، ومرافقة المبادرات والمشاريع الشبابية.</p>
+    <p class="axis-note">المحور الأول من البرنامج الانتخابي.</p>
+   </details>
 
-                    <div>
-                        <div class="hero-card-line"></div>
+   <details class="program-card">
+    <summary><span class="axis-number">02</span><span class="axis-title">التعليم والتكوين وتنمية المهارات</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تعزيز فرص التكوين التطبيقي وتنمية المهارات وربط مسارات التعليم والتكوين بمتطلبات الحياة المهنية.</p>
+    <p class="axis-note">المحور الثاني من البرنامج الانتخابي.</p>
+   </details>
 
-                        <small>
-                            المجلس الأعلى للشباب
-                        </small>
+   <details class="program-card">
+    <summary><span class="axis-number">03</span><span class="axis-title">التحول الرقمي والذكاء الاصطناعي</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تمكين الشباب من المشاركة في الاقتصاد الرقمي والاستفادة من فرص التكنولوجيا والابتكار والذكاء الاصطناعي.</p>
+    <p class="axis-note">المحور الثالث من البرنامج الانتخابي.</p>
+   </details>
 
-                        <h2>
-                            شباب ميلة
-                        </h2>
+   <details class="program-card">
+    <summary><span class="axis-number">04</span><span class="axis-title">المشاركة الشبابية والمواطنة</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تعزيز مشاركة الشباب في الحياة العامة وفضاءات الحوار والتشاور والمساهمة في الشأن المحلي.</p>
+    <p class="axis-note">المحور الرابع من البرنامج الانتخابي.</p>
+   </details>
 
-                        <small>
-                            الرؤية · المشاركة · الحوار · المتابعة
-                        </small>
-                    </div>
+   <details class="program-card">
+    <summary><span class="axis-number">05</span><span class="axis-title">المجتمع المدني والعمل الجمعوي</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تشجيع العمل الجمعوي وتطوير التعاون بين الجمعيات والمبادرات الشبابية والهيئات المعنية.</p>
+    <p class="axis-note">المحور الخامس من البرنامج الانتخابي.</p>
+   </details>
 
-                </div>
+   <details class="program-card">
+    <summary><span class="axis-number">06</span><span class="axis-title">الصحة والصحة النفسية</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">الاهتمام بانشغالات الشباب المرتبطة بالصحة والصحة النفسية والتوعية والوقاية والوصول إلى الخدمات.</p>
+    <p class="axis-note">المحور السادس من البرنامج الانتخابي.</p>
+   </details>
 
-            </div>
+   <details class="program-card">
+    <summary><span class="axis-number">07</span><span class="axis-title">الرياضة والترفيه</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">دراسة احتياجات الشباب في مجال الرياضة والترفيه وتشجيع الأنشطة والمبادرات الرياضية المحلية.</p>
+    <p class="axis-note">المحور السابع من البرنامج الانتخابي.</p>
+   </details>
 
-        </div>
+   <details class="program-card">
+    <summary><span class="axis-number">08</span><span class="axis-title">الثقافة والفنون والإبداع</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">دعم التعبير الثقافي والفني والإبداعي وإبراز المواهب والطاقات الشبابية في الولاية.</p>
+    <p class="axis-note">المحور الثامن من البرنامج الانتخابي.</p>
+   </details>
 
-    </section>
+   <details class="program-card">
+    <summary><span class="axis-number">09</span><span class="axis-title">البيئة والتنمية المستدامة</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تعزيز المشاركة البيئية للشباب وتشجيع المبادرات المحلية المرتبطة بحماية البيئة والتنمية المستدامة.</p>
+    <p class="axis-note">المحور التاسع من البرنامج الانتخابي.</p>
+   </details>
 
-    <!-- قسم من أنا -->
-    <section class="about-section" id="about">
+   <details class="program-card">
+    <summary><span class="axis-number">10</span><span class="axis-title">المرأة الشابة وتكافؤ الفرص</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تعزيز مشاركة المرأة الشابة في الحياة الاقتصادية والاجتماعية والثقافية وتوسيع فرص المشاركة المتكافئة.</p>
+    <p class="axis-note">المحور العاشر من البرنامج الانتخابي.</p>
+   </details>
 
-        <div class="container">
+   <details class="program-card">
+    <summary><span class="axis-number">11</span><span class="axis-title">الشباب في المناطق الريفية والنائية</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">مراعاة خصوصية احتياجات الشباب في المناطق الريفية والنائية وتعزيز حضورهم في مسارات التشاور والاقتراح.</p>
+    <p class="axis-note">المحور الحادي عشر من البرنامج الانتخابي.</p>
+   </details>
 
-            <div class="section-heading">
-                <span>ABOUT THE CANDIDATE</span>
-                <h2>من أنا؟</h2>
-                <p>
-                    تعرف على المترشح وصفته ومجال تمثيله.
-                </p>
-            </div>
+   <details class="program-card">
+    <summary><span class="axis-number">12</span><span class="axis-title">شباب الجالية الجزائرية بالخارج</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تعزيز التواصل مع الكفاءات الجزائرية بالخارج والاستفادة من خبراتها وتجاربها وتبادل المعرفة.</p>
+    <p class="axis-note">المحور الثاني عشر من البرنامج الانتخابي.</p>
+   </details>
 
-            <div class="about-container">
+   <details class="program-card">
+    <summary><span class="axis-number">13</span><span class="axis-title">الإدماج الاجتماعي والتضامن</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تشجيع المبادرات التضامنية والتطوعية وضمان حضور مختلف الفئات الشبابية في الحياة العامة.</p>
+    <p class="axis-note">المحور الثالث عشر من البرنامج الانتخابي.</p>
+   </details>
 
-                <div class="about-identity">
+   <details class="program-card">
+    <summary><span class="axis-number">14</span><span class="axis-title">السكن والنقل والخدمات العمومية</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">رصد انشغالات الشباب المتعلقة بالسكن والنقل والخدمات العمومية ونقلها إلى الجهات المختصة.</p>
+    <p class="axis-note">المحور الرابع عشر من البرنامج الانتخابي.</p>
+   </details>
 
-                    <div class="about-monogram">KS</div>
+   <details class="program-card">
+    <summary><span class="axis-number">15</span><span class="axis-title">الحوكمة والتقييم والمتابعة</span><span class="axis-toggle">+</span></summary>
+    <p class="axis-description">تنظيم العمل المؤسساتي وتوثيق الانشغالات وإعداد التقارير ومتابعة التوصيات وتقييم النتائج.</p>
+    <p class="axis-note">المحور الخامس عشر من البرنامج الانتخابي.</p>
+   </details>
 
-                    <h3>خباب سعيد</h3>
-
-                    <p>
-                        مترشح لعضوية المجلس الأعلى للشباب
-                        عن بلدية وولاية ميلة.
-                    </p>
-
-                </div>
-
-                <div class="about-content">
-
-                    <h3>التعريف بالمترشح</h3>
-
-                    <p>
-                        هذه المنصة فضاء تعريفي لعرض البرنامج
-                        الانتخابي المحلي، والرؤية المقترحة
-                        لمرافقة قضايا الشباب عبر بلديات ولاية ميلة،
-                        إلى جانب إتاحة مساحة للحوار وتبادل المقترحات.
-                    </p>
-
-                    <div class="about-details">
-
-                        <div class="about-detail">
-                            <strong>الاسم واللقب</strong>
-                            <span>خباب سعيد</span>
-                        </div>
-
-                        <div class="about-detail">
-                            <strong>الصفة</strong>
-                            <span>مترشح لعضوية المجلس الأعلى للشباب</span>
-                        </div>
-
-                        <div class="about-detail">
-                            <strong>النطاق الجغرافي</strong>
-                            <span>بلدية وولاية ميلة</span>
-                        </div>
-
-                        <div class="about-detail">
-                            <strong>القائمة</strong>
-                            <span>قائمة الكفاءات الوطنية</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
+  </div>
+ </div>
+</section>
 
 </main>
 
-
-    <!-- تذييل الموقع -->
-    <footer>
-
-    </footer>
+<!-- FOOTER -->
+<footer class="site-footer" id="contact">
+ <div class="container footer-content">
+  <div>
+   <strong>خباب سعيد</strong>
+   <p>مرشح لعضوية المجلس الأعلى للشباب عن بلدية وولاية ميلة</p>
+  </div>
+  <div class="footer-copy">
+   جميع الحقوق محفوظة © 2026
+  </div>
+ </div>
+</footer>
 
 </body>
 </html>
